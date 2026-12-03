@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mehmet Kaya — Curriculum Vitae</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container" id="cv-root"></main>
+
+  <div class="chat-widget" id="chat-widget">
+    <div class="chat-panel" id="chat-panel" role="dialog" aria-label="Ask about Mehmet Kaya" hidden>
+      <header class="chat-header">
+        <div>
+          <p class="chat-title">Ask about Mehmet</p>
+          <p class="chat-subtitle">Answers grounded in CV data</p>
+        </div>
+        <button class="chat-close" id="chat-close" type="button" aria-label="Close chat">Close</button>
+      </header>
+      <div class="chat-messages" id="chat-messages">
+        <div class="chat-msg assistant">Ask me anything about Mehmet Kaya's education, projects, skills, or experience.</div>
+      </div>
+      <form class="chat-form" id="chat-form">
+        <input class="chat-input" id="chat-input" type="text" placeholder="e.g. Why should I hire Mehmet?" autocomplete="off" required>
+        <button class="chat-send" id="chat-send" type="submit">Send</button>
+      </form>
+    </div>
+    <button class="chat-toggle" id="chat-toggle" type="button" aria-label="Open chat assistant" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+{
+  "name": "Mehmet Kaya",
+  "headline": "Computer Engineering Student | Aspiring Software Engineer",
+  "location": "Istanbul, Türkiye",
+  "contact": {
+    "email": "mehmet.kaya@example.com",
+    "phone": "+90 555 000 0000",
+    "linkedin": "https://linkedin.com/in/mehmet-kaya-example",
+    "linkedinLabel": "linkedin.com/in/mehmet-kaya-example",
+    "github": "https://github.com/mehmetkaya-example",
+    "githubLabel": "github.com/mehmetkaya-example"
+  },
+  "summary": "Motivated Computer Engineering undergraduate at Boğaziçi University with a strong interest in software development, cloud technologies, and artificial intelligence. Experienced in developing web applications and working with modern programming languages and development tools. Enjoys solving complex problems, collaborating with teams, and continuously learning new technologies. Currently seeking internship opportunities to gain hands-on industry experience and contribute to innovative projects.",
+  "experience": [
+    {
+      "role": "Software Development Intern",
+      "company": "TechNova Solutions",
+      "location": "Istanbul, Türkiye",
+      "period": "June 2026 – August 2026",
+      "highlights": [
+        "Assisted in developing and maintaining web application features using React and JavaScript.",
+        "Collaborated with senior developers to identify and resolve software bugs.",
+        "Participated in code reviews and agile development meetings.",
+        "Worked with REST APIs to integrate frontend applications with backend services."
+      ]
+    },
+    {
+      "role": "Freelance Web Developer",
+      "company": "Independent Projects",
+      "location": "",
+      "period": "January 2025 – Present",
+      "highlights": [
+        "Designed and developed responsive websites for small projects.",
+        "Created user-friendly interfaces using HTML, CSS, and JavaScript.",
+        "Improved website performance and cross-device compatibility."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Personal Portfolio Website",
+      "stack": "HTML, CSS, JavaScript",
+      "highlights": [
+        "Designed and developed a responsive personal portfolio website.",
+        "Implemented interactive sections to present projects, skills, and professional experience.",
+        "Focused on accessibility, performance, and responsive design."
+      ]
+    },
+    {
+      "name": "Student Course Management System",
+      "stack": "Python, Flask, SQLite",
+      "highlights": [
+        "Developed a web-based application for managing student courses and academic schedules.",
+        "Implemented user authentication and CRUD operations.",
+        "Designed a relational database to store student and course information."
+      ]
+    },
+    {
+      "name": "Real-Time Weather Application",
+      "stack": "React, JavaScript, REST API",
+      "highlights": [
+        "Built a weather application that retrieves current weather information from an external API.",
+        "Developed a responsive interface for displaying temperature, humidity, and weather conditions.",
+        "Implemented error handling and dynamic search functionality."
+      ]
+    }
+  ],
+  "education": {
+    "institution": "Boğaziçi University",
+    "location": "Istanbul, Türkiye",
+    "degree": "Bachelor of Science in Computer Engineering",
+    "period": "September 2023 – June 2027 (Expected)",
+    "coursework": "Data Structures, Algorithms, Database Systems, Object-Oriented Programming, Operating Systems, Computer Networks",
+    "interests": "Software Engineering, Artificial Intelligence, Cloud Computing"
+  },
+  "skills": [
+    { "category": "Programming Languages", "items": "Python, Java, C, JavaScript" },
+    { "category": "Web Development", "items": "HTML, CSS, React, Flask" },
+    { "category": "Databases", "items": "MySQL, SQLite" },
+    { "category": "Tools & Technologies", "items": "Git, GitHub, Linux, Docker (Basic)" },
+    { "category": "Other Skills", "items": "Object-Oriented Programming, Data Structures, REST APIs, Problem Solving" }
+  ],
+  "languages": [
+    { "name": "Turkish", "level": "Native" },
+    { "name": "English", "level": "Advanced (C1)" }
+  ],
+  "certifications": [
+    "Python for Everybody — University of Michigan (Online)",
+    "Introduction to Cloud Computing — IBM SkillsBuild",
+    "Git and GitHub Fundamentals — Online Course"
+  ],
+  "extracurriculars": [
+    {
+      "role": "Member — Boğaziçi University Software and Informatics Club",
+      "period": "October 2024 – Present",
+      "highlights": [
+        "Participate in technical workshops and software development events.",
+        "Attend discussions and presentations about emerging technologies.",
+        "Collaborate with other students on programming-related activities."
+      ]
+    }
+  ],
+  "interests": "Software Engineering, Artificial Intelligence, Open-Source Development, Cloud Computing, Technology Entrepreneurship, and Problem Solving."
+}
